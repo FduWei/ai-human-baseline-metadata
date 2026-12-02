@@ -1,0 +1,67 @@
+{
+  "created_at": "2026-11-11T06:57:38.006998+00:00",
+  "platform": "Paratera GECP",
+  "system": "Linux-5.15.0-140-generic-x86_64-with-glibc2.35",
+  "python": "3.12.15",
+  "torch": "2.7.1+cu128",
+  "transformers": "4.57.1",
+  "cuda_available": true,
+  "cuda_runtime": "12.8",
+  "gpu": [
+    "NVIDIA GeForce RTX 5090, 32607 MiB, 595.58.03"
+  ],
+  "base_model": {
+    "model_id": "BAAI/bge-reranker-v2-m3",
+    "source": "ModelScope",
+    "revision": "e099d4b9cdbd291b1569d416f19aaa6523570bc3"
+  },
+  "training": {
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "micro_batch_size": 2,
+    "gradient_accumulation": 64,
+    "effective_batch_size": 128,
+    "max_length": 256,
+    "seed": 20261030,
+    "best_epoch": 1
+  },
+  "files": {
+    "base_model": {
+      "bytes": 2271071852,
+      "sha256": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286"
+    },
+    "best_model": {
+      "bytes": 2271071852,
+      "sha256": "d962e1496402f8ec6a680b8ea97409ff5c31e65c01167f43ee81e09e44b416cc"
+    },
+    "train": {
+      "bytes": 1171814,
+      "sha256": "0d6cd261f1b8e67d4d4f10af4e3dbdc868eaad0edd9ca3313dd74da906aea096"
+    },
+    "validation": {
+      "bytes": 352885,
+      "sha256": "500f285dc1c508f56812639bd322f74551f687ff52f6242675e1a4dc70d63884"
+    },
+    "candidate_pairs": {
+      "bytes": 6454472,
+      "sha256": "55fcd39a2a5ef1110664c92062f98e82a1f0d09eb80fd51f975088270b0991eb"
+    },
+    "predictions": {
+      "bytes": 8346193,
+      "sha256": "265562b421a9d2407fdf26be0087f775829c72517c3101429ebf245c5c689ab1"
+    },
+    "threshold": {
+      "bytes": 10350,
+      "sha256": "fce395df90212cb2d249b140c919e6dcc308d125538be6b090b475d6a9562e9f"
+    },
+    "summary": {
+      "bytes": 2008,
+      "sha256": "1fa96b45b434ad169ffcdc4914186ff07f87835c24538354eaae65922421d432"
+    },
+    "per_paper": {
+      "bytes": 7446,
+      "sha256": "4471fd481e2de79057462af8aa31965d5bd789250d28601fa9b9757f6d051c21"
+    }
+  },
+  "note": "This model manifest originates from the 2026-11-11 training/sample run. Full revised inference is described in inference_metadata.json."
+}

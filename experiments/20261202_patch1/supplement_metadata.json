@@ -1,0 +1,50 @@
+{
+  "revision": "2026-12-02-supplement-1",
+  "run_id": "B05|deepseek-flash|QL_R1",
+  "paper": "B05",
+  "model": "deepseek-flash",
+  "group": "QL_R1",
+  "condition": "Q",
+  "tier": "L",
+  "repetition": 1,
+  "source_zip_sha256": "0641fecb3cecbc5057bad9222f6ee28fa9cb3a387bb83c530cc8e4687da771f3",
+  "source_tree_sha256": "bfce7fe729781c1d4a1a5bdef790187bf6ef8e7d4944ffbe9a5248869f2e584b",
+  "ai_nodes": 22,
+  "ai_B_nodes": 5,
+  "ai_C_nodes": 17,
+  "human_B_nodes": 8,
+  "human_C_nodes": 49,
+  "candidate_pairs": 873,
+  "bidirectional_scores": 1746,
+  "warnings": [],
+  "files": {
+    "ai_nodes": {
+      "path": "supplement_ai_nodes.jsonl",
+      "sha256": "5d16a758cf63d581fc099454558c7cb6b2def597f461291cb69a0d6a01449056"
+    },
+    "candidate_pairs": {
+      "path": "supplement_candidate_pairs.jsonl",
+      "sha256": "45eaf4519101506778e8e8fe3f112a37f5360caabba2b3c52e8517e4232a05a7"
+    }
+  },
+  "extraction_metadata": {
+    "paper": "B05",
+    "model": "DeepSeek-V4.1-Flash",
+    "run": "QL_R1",
+    "status": "extracted_and_validated",
+    "source_essay_sha256": "339b27c95b041f5c7b4812ef1271ac424c555ffd2e0523a9df0700921591923f",
+    "clean_input_sha256": "823cb5f9ac1e12835b967d5e8990fdd3c8c5e15f39549577564268d47a4ef3d0",
+    "extraction_script_sha256": "054f7a9f7828327cb1ce7690321be55fc1c057b518dc1b55a903ebd6a6fb8f2b",
+    "temperature": 0.0,
+    "max_tokens": 8192,
+    "paragraphs": 24,
+    "text_paragraphs": 17,
+    "materials": 80,
+    "output_tree_sha256": "bfce7fe729781c1d4a1a5bdef790187bf6ef8e7d4944ffbe9a5248869f2e584b",
+    "output_A_nodes": 1,
+    "output_B_nodes": 5,
+    "output_C_nodes": 17,
+    "validation_errors": [],
+    "metadata_standardized": true
+  }
+}

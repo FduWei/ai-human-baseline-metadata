@@ -1,0 +1,138 @@
+{
+  "revision": "2026-12-02-supplement-1",
+  "run_id": "B05|deepseek-flash|QL_R1",
+  "source_zip_sha256": "0641fecb3cecbc5057bad9222f6ee28fa9cb3a387bb83c530cc8e4687da771f3",
+  "source_tree_sha256": "bfce7fe729781c1d4a1a5bdef790187bf6ef8e7d4944ffbe9a5248869f2e584b",
+  "supplement": {
+    "ai_nodes": 22,
+    "ai_B_nodes": 5,
+    "ai_C_nodes": 17,
+    "candidate_pairs": 873,
+    "bidirectional_scores": 1746,
+    "validation_errors": []
+  },
+  "run_results": {
+    "B": {
+      "run_id": "B05|deepseek-flash|QL_R1",
+      "paper_id": "B05",
+      "paper_group": "B",
+      "model": "deepseek-flash",
+      "group": "QL_R1",
+      "condition": "Q",
+      "tier": "L",
+      "repetition": "1",
+      "level": "B",
+      "candidate_pairs": "40",
+      "human_nodes": "8",
+      "ai_nodes": "5",
+      "ai_to_human_node_ratio": "0.625",
+      "matched_ai_nodes": "1",
+      "unmatched_ai_nodes": "4",
+      "ai_match_coverage": "0.2",
+      "covered_human_nodes": "1",
+      "human_reference_coverage": "0.125",
+      "mean_best_probability": "0.16689769886434078",
+      "median_best_probability": "0.19466837495565414"
+    },
+    "C": {
+      "run_id": "B05|deepseek-flash|QL_R1",
+      "paper_id": "B05",
+      "paper_group": "B",
+      "model": "deepseek-flash",
+      "group": "QL_R1",
+      "condition": "Q",
+      "tier": "L",
+      "repetition": "1",
+      "level": "C",
+      "candidate_pairs": "833",
+      "human_nodes": "49",
+      "ai_nodes": "17",
+      "ai_to_human_node_ratio": "0.3469387755102041",
+      "matched_ai_nodes": "4",
+      "unmatched_ai_nodes": "13",
+      "ai_match_coverage": "0.23529411764705882",
+      "covered_human_nodes": "3",
+      "human_reference_coverage": "0.061224489795918366",
+      "mean_best_probability": "0.24649945142514565",
+      "median_best_probability": "0.21544168889522552"
+    },
+    "ALL": {
+      "run_id": "B05|deepseek-flash|QL_R1",
+      "paper_id": "B05",
+      "paper_group": "B",
+      "model": "deepseek-flash",
+      "group": "QL_R1",
+      "condition": "Q",
+      "tier": "L",
+      "repetition": "1",
+      "level": "ALL",
+      "candidate_pairs": "873",
+      "human_nodes": "57",
+      "ai_nodes": "22",
+      "ai_to_human_node_ratio": "0.38596491228070173",
+      "matched_ai_nodes": "5",
+      "unmatched_ai_nodes": "17",
+      "ai_match_coverage": "0.22727272727272727",
+      "covered_human_nodes": "4",
+      "human_reference_coverage": "0.07017543859649122",
+      "mean_best_probability": "0.22840814402496273",
+      "median_best_probability": "0.2069765329360962"
+    }
+  },
+  "overall_changes": {
+    "candidate_pairs": {
+      "base": 1064292,
+      "revised": 1065165,
+      "delta": 873
+    },
+    "ai_nodes": {
+      "base": 48576,
+      "revised": 48598,
+      "delta": 22
+    },
+    "matched_ai_nodes": {
+      "base": 8086,
+      "revised": 8091,
+      "delta": 5
+    },
+    "ai_match_coverage": {
+      "base": 0.16646080368906455,
+      "revised": 0.16648833285320383,
+      "delta": 2.7529164139283857e-05
+    },
+    "covered_human_node_opportunities": {
+      "base": 6430,
+      "revised": 6434,
+      "delta": 4
+    },
+    "human_reference_coverage": {
+      "base": 0.10792212151728768,
+      "revised": 0.10798925814031554,
+      "delta": 6.713662302786083e-05
+    },
+    "mean_run_ai_match_coverage": {
+      "base": 0.1693344273444299,
+      "revised": 0.16936661528883454,
+      "delta": 3.218794440462691e-05
+    },
+    "mean_run_human_reference_coverage": {
+      "base": 0.12373590913636191,
+      "revised": 0.12377489549113774,
+      "delta": 3.898635477582457e-05
+    }
+  },
+  "revised_overall": {
+    "level": "ALL",
+    "runs": 1800,
+    "candidate_pairs": 1065165,
+    "human_node_opportunities": 59580,
+    "ai_nodes": 48598,
+    "ai_to_human_node_ratio": 0.8156764014770057,
+    "matched_ai_nodes": 8091,
+    "ai_match_coverage": 0.16648833285320383,
+    "covered_human_node_opportunities": 6434,
+    "human_reference_coverage": 0.10798925814031554,
+    "mean_run_ai_match_coverage": 0.16936661528883454,
+    "mean_run_human_reference_coverage": 0.12377489549113774
+  }
+}

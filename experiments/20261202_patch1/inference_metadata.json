@@ -1,0 +1,17 @@
+{
+  "architectures": [
+    "XLMRobertaForSequenceClassification"
+  ],
+  "created_at": "2026-12-02T03:36:32.747142+00:00",
+  "device": "cuda",
+  "model_type": "xlm-roberta",
+  "oom_reductions": 0,
+  "output_sha256": "037c55bf89f2aa70e50297cb6d2b5e5fe50905a065c4e5a1791e0cc3d50cb6bf",
+  "requested_batch_size": 128,
+  "actual_batch_size": 128,
+  "rows": 1065165,
+  "symmetric": true,
+  "revision": "2026-12-02-supplement-1",
+  "base_output_sha256": "bb33fc6aeee3a6b3e505a5e5280c743839eb9bf44e1ae12f013344c34dac14b5",
+  "supplement_output_sha256": "dc725e3884165a5971422de72d7c246a63338ac68eab39e82680c25625dbd452"
+}
