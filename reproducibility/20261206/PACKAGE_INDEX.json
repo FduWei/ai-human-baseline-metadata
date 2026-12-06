@@ -1,0 +1,20 @@
+[
+  {
+    "file": "RESEARCH_CORE_20261206.zip",
+    "bytes": 478810349,
+    "sha256": "ab8646197a5ee4a65165fe9496307e152d9088d493c171fd0dafff41b305cbeb",
+    "payload_files": 295
+  },
+  {
+    "file": "RESEARCH_BEST_20261206.zip",
+    "bytes": 1837606838,
+    "sha256": "4bc4e119a0c6307b7190eed809b17cad845f53e85c84b2aa16e3d05ae301f3fb",
+    "payload_files": 5
+  },
+  {
+    "file": "RESEARCH_BASE_20261206.zip",
+    "bytes": 1424768426,
+    "sha256": "d4ce5a4760ee6e518c9cf14c419f4bc938540f6ec9c942068cc4a3f10ee87a5b",
+    "payload_files": 14
+  }
+]

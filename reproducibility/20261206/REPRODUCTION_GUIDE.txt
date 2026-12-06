@@ -1,0 +1,42 @@
+JEV命题匹配研究复现交付说明（2026-12-06）
+
+将 CORE、BEST、BASE 三个 ZIP 解压到同一个目录，合并 research_bundle 文件夹。
+CORE：原始全量输入、补测输入、规范化节点、全部预测、训练/验证样本、历史来源、代码、日志、阈值和环境。
+BEST：本次实际使用的最佳微调权重及分词器。
+BASE：当时下载并使用的基础模型快照，用于离线重训。
+每个包有独立 SHA256 清单；PACKAGE_INDEX.json 提供压缩包级哈希。
+
+环境：建议 Linux + NVIDIA GPU。实际版本见 environment/pip_freeze.txt、gpu.txt、python.txt。
+原 requirements_original.lock 是早期声明，实际运行环境以 pip_freeze 为准；CUDA/PyTorch须按实际硬件部署。
+基础统计复算仅使用 Python 标准库。GPU推理/训练还需 torch、transformers 等依赖。
+
+在 research_bundle 下执行：
+  python reproduce_research.py verify      检查已解压包内所有文件哈希
+  python reproduce_research.py threshold   从687对验证预测重选阈值，并断言等于保存阈值
+  python reproduce_research.py statistics  从全量预测重新汇总，输出在 results/revised
+  python reproduce_research.py prepare     从1800轮原始ZIP与基线ZIP重建节点和候选对，并重建补测873对
+  python reproduce_research.py infer       拼接原全量与补测候选对，使用最佳权重重跑双向推理
+  python reproduce_research.py train       从保存的基础模型与训练/验证数据重新训练
+
+训练：2354对训练、687对验证；20篇/5篇论文划分，无训练验证论文交集。
+训练3 epoch、micro-batch 2、累积64、有效batch128、lr2e-5、max_length256、seed20261030。
+原最佳检查点为epoch1，按验证损失选择。
+阈值：0.26994241029024124。验证集分数正反方向sigmoid后取均值，搜索全部不同分数及0/0.5/1，以F1最大化；并列按MCC与距0.5距离选择。
+本次最终版本：30篇、1800轮、48598个AI节点、993个人类节点、1065165对、2130330次双向打分。
+AI匹配8091个，覆盖率0.16648833285320383，详见 results/reference_summary.json。
+人类覆盖机会数6434/59580，覆盖率0.10798925814031554。
+节点匹配统计取每个AI节点的最佳人类匹配，再按阈值判断；人类覆盖按这些最佳匹配去重。
+
+版本：results/base 是11月24日补测前全量，results/revised 是12月2日修订版。
+supplement 保存 B05|deepseek-flash|QL_R1 的22个新增节点、873对增量打分与来源。
+results/sample 是11月11日每篇一组的20篇抽样，不能与30篇1800轮总体直接当作同一实验规模比较。
+历史目录说明的是早期输入状态，包括当时尚未满足的要求，不代表后续最终版本状态。
+部分历史脚本保留绝对路径，仅作审计；复现入口为根目录 reproduce_research.py。
+
+研究边界：自动构造标签均为auto_checked，不是逐对人工金标准；验证结果不能替代独立人工验收。
+本包支持复现训练输入、阈值选择、模型推理及覆盖统计，不保证不同硬件环境下浮点结果逐比特一致。
+未保留外部LLM抽取的服务端模型权重，原论文生成/二轮抽取无法保证逐字再生成；以保存的树、正文、配置和来源哈希审计。
+不保证仅由原始树完整重建全部历史训练标签；明确保留实际训练/验证文件作为重训依据。
+未发现可用的独立人工审阅测试集，不虚构人工测试结论。
+权重用于从最佳检查点重跑；未交付优化器状态，因此不声称支持从任意中间步精确续训。
+数据包含论文和命题文本；本次仅整理为本地交付，未自动上传到公开GitHub。

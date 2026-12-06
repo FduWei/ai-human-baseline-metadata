@@ -1,0 +1,12 @@
+{
+  "raw_input_reconstruction": "PASS: base candidate pairs hash matches original; supplement 873 pairs rebuilt",
+  "full_statistics": "PASS: all summary JSON fields identical",
+  "gpu_inference_smoke": {
+    "pairs": 8,
+    "max_probability_difference": 4.6566128730773926e-08,
+    "tolerance": 1e-05,
+    "status": "PASS"
+  },
+  "threshold": "PASS: reproduced 0.26994241029024124 from 687 validation predictions",
+  "not_run": "Full model retraining and full GPU inference not rerun during packaging. Saved checkpoints and all inputs are included."
+}
